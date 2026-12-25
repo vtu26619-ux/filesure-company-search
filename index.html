@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Search | FileSure</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="FileSure home">FileSure</a>
+    <span class="header-note">Indian company and LLP records</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">COMPANY SEARCH</p>
+      <h1>Find a company</h1>
+      <p class="intro-text">
+        Search by company name, former name, or company number.
+      </p>
+    </section>
+
+    <section class="search-panel" aria-label="Search and filter companies">
+      <label for="searchInput">Company name or number</label>
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Try a name, old name, or company number"
+        autocomplete="off"
+      >
+
+      <div class="filters">
+        <div class="filter-field">
+          <label for="stateFilter">State</label>
+          <select id="stateFilter">
+            <option value="">All states</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="statusFilter">Status</label>
+          <select id="statusFilter">
+            <option value="">All statuses</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="clearButton" type="button">Clear search</button>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="results-heading">
+        <h2>Search results</h2>
+        <p id="resultCount"></p>
+      </div>
+
+      <div id="message" class="message">
+        Enter a company name, former name, or company number to begin.
+      </div>
+
+      <div id="results" class="results-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Company information from the provided project dataset.</p>
+  </footer>
+</body>
+</html>
